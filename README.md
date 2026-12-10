@@ -176,9 +176,11 @@ experiments comparing the following implementations:
 Evaluation metrics include AUROC, Average Precision (AP),
 TP@K, Precision@K, F1@K, and execution time.
 
-## AI-Assisted Development and Transparency
+## AI-Assisted Programming and Research Transparency
 
-OpenAI ChatGPT was used to assist with source-code analysis, implementation, optimization, debugging, unit tests, and experimental notebook development. Relevant prompts, model identifiers (where known), code modifications, and validation procedures will be documented. AI-assisted contributions remain subject to human review and experimental validation.
+For detailed information about AI-assisted development,
+LLM versions, access dates, prompts, code modifications,
+and validation procedures, see [AI_USAGE.md](./AI_USAGE.md).
 
 ## References and Acknowledgments
 
