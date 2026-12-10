@@ -164,6 +164,17 @@ Initial experiments use the [Credit Card Fraud Detection dataset (MLG-ULB)](http
 Comparative experiments evaluate HBOS (PyOD), HBOS (by Kanatoko), and m-HBOS using AUROC, Average Precision (AP), TP@K, Precision@K, F1@K, and execution time. Class labels are used for evaluation, not unsupervised model fitting.
 
 Experimental notebooks and benchmark results will be added to the repository. Dataset size above describes the full dataset, not necessarily every experimental subset.
+## Reproducible Experimental Notebooks
+
+The [notebooks](./notebooks/) directory provides reproducible
+experiments comparing the following implementations:
+
+- HBOS (PyOD)
+- HBOS (by Kanatoko)
+- HBOS (m-HBOS)
+
+Evaluation metrics include AUROC, Average Precision (AP),
+TP@K, Precision@K, F1@K, and execution time.
 
 ## AI-Assisted Development and Transparency
 
