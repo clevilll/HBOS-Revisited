@@ -1,6 +1,6 @@
 # HBOS Revisited — m-HBOS
 
-**<ins>M</ins>odified <ins>H</ins>istogram-<ins>B</ins>ased <ins>O</ins>utlier <ins>S</ins>core**
+**<ins>M</ins>odified <ins>H</ins>istogram-<ins>B</ins>ased <ins>O</ins>utlier <ins>S</ins>core**: A reproducible, NumPy-optimized Python implementation of the original Histogram-Based Outlier Score (HBOS), supporting static and dynamic histogram binning, with comparative benchmarks and AI-assisted development transparency.
 
 ## What is m-HBOS?
 
@@ -12,15 +12,15 @@ The project aims to improve scientific reproducibility, computational efficiency
 
 HBOS constructs a univariate histogram for each numerical feature, normalizes histogram densities by their maximum, and aggregates inverse logarithmic density contributions. It assumes feature independence.
 
-$$
-\operatorname{HBOS}(x)=\sum_{j=1}^{d}\log\left(\frac{1}{\operatorname{hist}_j(x_j)}\right)
-$$
+```math
+\mathrm{HBOS}(x)=\sum_{j=1}^{d}\log\left(\frac{1}{\mathrm{hist}_j(x_j)}\right)
+```
 
 The current implementation uses base-10 logarithms and a density floor $\epsilon$:
 
-$$
-S(x)=-\sum_{j=1}^{d}\log_{10}\left(\max(\operatorname{hist}_j(x_j),\epsilon)\right)
-$$
+```math
+S(x)=-\sum_{j=1}^{d}\log_{10}\left(\max(\mathrm{hist}_j(x_j),\epsilon)\right)
+```
 
 This expression applies to observations matched to histogram bins; unmatched values follow the configured out-of-range policy. Higher scores indicate more anomalous observations, not probabilities of fraud or attack.
 
